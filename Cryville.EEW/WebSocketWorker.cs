@@ -99,7 +99,17 @@ namespace Cryville.EEW {
 					}
 					finally {
 						if (socket.State == WebSocketState.Open) {
-							await socket.CloseAsync(WebSocketCloseStatus.NormalClosure, null, cancellationToken).ConfigureAwait(true);
+							try {
+								await socket.CloseAsync(WebSocketCloseStatus.NormalClosure, null, cancellationToken).ConfigureAwait(true);
+							}
+							catch (WebSocketException ex) {
+								OnError(new SourceWorkerNetworkException("Could not close the connection normally.", ex));
+							}
+							catch (OperationCanceledException ex) {
+								if (!cancellationToken.IsCancellationRequested) {
+									OnError(new SourceWorkerNetworkException("Connection close cancelled.", ex));
+								}
+							}
 						}
 					}
 				reconnect:
