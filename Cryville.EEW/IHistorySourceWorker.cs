@@ -14,9 +14,10 @@ namespace Cryville.EEW {
 		/// Raised when historical events are received.
 		/// </summary>
 		/// <remarks>
-		/// Should be raised only once per call to <see cref="RunAsync(CancellationToken)" />.
+		/// <para>The <see cref="IHistoricalEventHolder" /> instances should be valid until the task returned by the handler is completed.</para>
+		/// <para>Should be raised only once per call to <see cref="RunAsync(CancellationToken)" />.</para>
 		/// </remarks>
-		event Handler<IEnumerable<IHistoricalEventHolder>>? HistoryReceived;
+		event AsyncHandler<IEnumerable<IHistoricalEventHolder>>? HistoryReceived;
 
 		/// <summary>
 		/// Runs the worker.
