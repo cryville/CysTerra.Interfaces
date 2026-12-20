@@ -17,6 +17,6 @@ namespace Cryville.EEW {
 		/// </summary>
 		/// <param name="cancellationToken">A cancellation token.</param>
 		/// <returns>The task.</returns>
-		Task<object> GetEventAsync(CancellationToken cancellationToken);
+		Task<object?> GetEventAsync(CancellationToken cancellationToken);
 	}
 }
