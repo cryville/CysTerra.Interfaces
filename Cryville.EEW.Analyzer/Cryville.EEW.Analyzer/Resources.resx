@@ -126,6 +126,15 @@
   <data name="AvoidSingleUseOfTagTypeKeyTitle" xml:space="preserve">
     <value>Reuse cached TagTypeKey instances</value>
   </data>
+  <data name="InvokeAsyncHandlerDescription" xml:space="preserve">
+    <value>Do not directly invoke an AsyncHandler because it only returns the task from the last subscriber. Use one of the extension Invoke methods instead.</value>
+  </data>
+  <data name="InvokeAsyncHandlerMessageFormat" xml:space="preserve">
+    <value>Do not directly invoke {0} because it only returns the task from the last subscriber. Use one of the extension Invoke methods instead.</value>
+  </data>
+  <data name="InvokeAsyncHandlerTitle" xml:space="preserve">
+    <value>Use extension methods to invoke AsyncHandler</value>
+  </data>
   <data name="NoFloatConversionConstructingQuantityDescription" xml:space="preserve">
     <value>Do not convert float to double when constructing a quantity.</value>
   </data>

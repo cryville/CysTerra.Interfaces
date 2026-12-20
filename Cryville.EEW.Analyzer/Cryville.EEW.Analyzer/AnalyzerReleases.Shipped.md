@@ -1,3 +1,9 @@
+## Release 0.8.16
+### New Rules
+Rule ID     | Category | Severity | Notes
+------------|----------|----------|--------------------
+CRYVEEW1005 | Usage | Warning | InvokeAsyncHandler
+
 ## Release 0.8.7
 ### New Rules
 Rule ID     | Category | Severity | Notes
