@@ -52,7 +52,7 @@ namespace Cryville.EEW {
 				for (; ; ) {
 					using var socket = new ClientWebSocket();
 					_socket = socket;
-					string? ua = WebUtils.ToUserAgent(GetType());
+					string? ua = UserAgentHelpers.ToUserAgent(GetType());
 					socket.Options.SetRequestHeader("User-Agent", string.IsNullOrWhiteSpace(ua) ? SharedSettings.UserAgent : $"{SharedSettings.UserAgent} {ua}");
 					using var ctsTimeout = new CancellationTokenSource(10000);
 					var ctTimeout = ctsTimeout.Token;

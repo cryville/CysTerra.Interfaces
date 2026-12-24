@@ -52,7 +52,7 @@ namespace Cryville.EEW {
 		protected HttpPullWorker(Uri uri) {
 			BaseUri = uri;
 			Client.DefaultRequestHeaders.UserAgent.ParseAdd(SharedSettings.UserAgent);
-			string? ua = WebUtils.ToUserAgent(GetType());
+			string? ua = UserAgentHelpers.ToUserAgent(GetType());
 			if (!string.IsNullOrWhiteSpace(ua)) Client.DefaultRequestHeaders.UserAgent.ParseAdd(ua);
 		}
 		int _disposed;
