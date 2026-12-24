@@ -1,7 +1,6 @@
 using Cryville.Common.Compat;
 using System;
 using System.Collections.Generic;
-using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
 using System.Text;
 
@@ -9,7 +8,6 @@ namespace Cryville.EEW.Report {
 	/// <summary>
 	/// Provides a set of <see langword="static" /> methods related to Roman numerals.
 	/// </summary>
-	[Experimental("CRYVEEW5001")]
 	public static class RomanNumerals {
 		/// <summary>
 		/// Creates an instance of the <see cref="ReportProperty" /> class with a value represented with a Roman numeral character.
