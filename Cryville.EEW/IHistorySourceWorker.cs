@@ -1,3 +1,5 @@
+using Cryville.EEW.ComponentModel;
+using System;
 using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
@@ -9,7 +11,7 @@ namespace Cryville.EEW {
 	/// <remarks>
 	/// For now, types implementing this interface should also implement <see cref="ISourceWorker" />.
 	/// </remarks>
-	public interface IHistorySourceWorker {
+	public interface IHistorySourceWorker : IDisposable, INamedComponent {
 		/// <summary>
 		/// Raised when historical events are received.
 		/// </summary>
